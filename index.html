@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Moonmouse House — Hidden Object Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <aside class="panel">
+      <div class="brand">Moonmouse House</div>
+      <h1>Find the tiny weird things.</h1>
+      <p class="sub">Drag to pan. Scroll or use buttons to zoom. Click hidden targets in the illustration.</p>
+      <div class="meter"><span id="foundCount">0</span>/<span id="totalCount">10</span> found</div>
+      <div class="bar"><div id="barFill"></div></div>
+      <ul id="targetList"></ul>
+      <div class="controls">
+        <button id="hintBtn">Hint</button>
+        <button id="resetBtn">Reset</button>
+        <button id="soundBtn">Sound: off</button>
+      </div>
+      <p id="message">First task: find the cat sitting on the chimney.</p>
+    </aside>
+
+    <main class="stage-wrap" id="viewport">
+      <div class="topbar">
+        <button id="zoomOut">−</button>
+        <button id="zoomIn">+</button>
+        <button id="centerBtn">Center</button>
+      </div>
+      <div id="world">
+        <img id="scene" src="assets/scene.png" alt="Black and white hand-drawn hidden object house scene" draggable="false" />
+        <div id="hotspots"></div>
+        <div id="floatLayer"></div>
+      </div>
+      <div class="toast" id="toast"></div>
+    </main>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
